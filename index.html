@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jig Patel | Architecture · Strategy · Delivery</title>
+    <meta
+      name="description"
+      content="Jig Patel - cloud / integration architect. I build reliable systems, simplify chaos, and make teams move faster."
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Favicon (optional). Replace with your own later. -->
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/512/847/847969.png"
+    />
+
+    <!-- Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      }
+
+      /* subtle glass card */
+      .glass {
+        background: rgba(255, 255, 255, 0.06);
+        box-shadow: 0 30px 120px rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+    </style>
+  </head>
+
+  <body class="bg-zinc-950 text-zinc-100 antialiased">
+    <!-- NAV -->
+    <header class="sticky top-0 z-50 backdrop-blur bg-zinc-950/60 border-b border-zinc-800/60">
+      <nav class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
+        <div class="text-sm font-semibold tracking-tight text-zinc-100">
+          Jig Patel
+        </div>
+        <div class="hidden sm:flex gap-6 text-zinc-400 text-sm">
+          <a href="#about" class="hover:text-zinc-100">About</a>
+          <a href="#experience" class="hover:text-zinc-100">Experience</a>
+          <a href="#focus" class="hover:text-zinc-100">Focus</a>
+          <a href="#contact" class="hover:text-zinc-100">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="relative max-w-6xl mx-auto px-4 pt-16 pb-24 md:pt-24 md:pb-32">
+      <!-- glow background -->
+      <div
+        class="absolute inset-0 -z-10 flex items-start justify-center blur-3xl"
+        aria-hidden="true"
+      >
+        <div
+          class="w-[600px] h-[300px] bg-gradient-to-tr from-indigo-600/20 via-purple-500/10 to-teal-400/10 rounded-full opacity-60"
+        ></div>
+      </div>
+
+      <div class="max-w-3xl">
+        <p class="text-xs uppercase tracking-[0.2em] text-indigo-400 font-medium">
+          Architecture · Strategy · Delivery
+        </p>
+
+        <h1
+          class="mt-4 text-4xl font-semibold tracking-tight text-zinc-100 sm:text-5xl leading-[1.1]"
+        >
+          I build reliable systems, calm down chaos, and help teams move faster.
+        </h1>
+
+        <p class="mt-6 text-lg text-zinc-400 max-w-xl leading-relaxed">
+          I'm Jig Patel, a cloud / integration architect. I design and scale
+          data flows, fix broken handoffs between teams, and turn fuzzy business
+          asks into something that actually ships.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a
+            href="#contact"
+            class="inline-flex items-center justify-center rounded-xl bg-indigo-600 text-white text-sm font-medium px-5 py-3 shadow-[0_20px_60px_rgba(99,102,241,0.6)] hover:bg-indigo-500 transition"
+            >Let's talk</a
+          >
+          <a
+            href="https://www.linkedin.com/"
+            class="inline-flex items-center justify-center rounded-xl bg-zinc-800 text-zinc-200 text-sm font-medium px-5 py-3 border border-zinc-700 hover:border-zinc-500 hover:bg-zinc-700/50 transition"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-6xl mx-auto px-4 py-16 md:py-24 border-t border-zinc-800/60">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="md:col-span-1">
+          <h2 class="text-zinc-100 text-xl font-semibold tracking-tight">
+            About
+          </h2>
+        </div>
+
+        <div class="md:col-span-2 space-y-6 text-zinc-400 text-base leading-relaxed">
+          <p>
+            I like calm, predictable systems — in tech and in life. My work is
+            usually the “this can't break” layer: integrations between core
+            platforms, file transfers, monitoring, audit trails, release
+            process, ownership clarity.
+          </p>
+
+          <p>
+            I'm technical enough to talk infra, message queues, data movement,
+            MFT, pipelines, error handling — and I'm business-focused enough to
+            sit with non-technical people, ask “what outcome are you actually
+            expecting?”, and translate that into something engineers can build
+            without guessing.
+          </p>
+
+          <p>
+            My priorities in work are simple: health, relationships, and
+            wealth, in that order. I try to design teams and systems around
+            those values so delivery is fast <span class="text-zinc-300 font-medium">and</span>
+            humane.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="max-w-6xl mx-auto px-4 py-16 md:py-24 border-t border-zinc-800/60">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="md:col-span-1">
+          <h2 class="text-zinc-100 text-xl font-semibold tracking-tight">
+            Experience & Impact
+          </h2>
+          <p class="text-zinc-500 text-sm leading-relaxed mt-4">
+            Selected work. (Details / full CV available on request.)
+          </p>
+        </div>
+
+        <div class="md:col-span-2 space-y-6">
+          <!-- card 1 -->
+          <div class="glass rounded-2xl p-6">
+            <div class="flex flex-wrap justify-between gap-2">
+              <div>
+                <h3 class="text-zinc-100 font-semibold text-base">
+                  Integration / Cloud Architecture Lead
+                </h3>
+                <p class="text-zinc-500 text-sm">
+                  Enterprise data & file movement, compliance, high reliability
+                </p>
+              </div>
+              <span class="text-xs text-zinc-500 bg-zinc-800/60 border border-zinc-700 rounded-md px-2 py-1 h-fit">
+                2023 – Present
+              </span>
+            </div>
+
+            <ul class="mt-4 text-zinc-400 text-sm leading-relaxed space-y-2 list-disc list-inside">
+              <li>
+                Designed secure managed file transfer (MFT) patterns so teams
+                could onboard vendors fast without risking PHI / PII exposure.
+              </li>
+              <li>
+                Built monitoring + alerting around key data feeds so we catch
+                failures in minutes, not when a VP screams.
+              </li>
+              <li>
+                Created simple “playbooks” and naming conventions so business,
+                dev, and support speak the same language.
+              </li>
+            </ul>
+          </div>
+
+          <!-- card 2 -->
+          <div class="glass rounded-2xl p-6">
+            <div class="flex flex-wrap justify-between gap-2">
+              <div>
+                <h3 class="text-zinc-100 font-semibold text-base">
+                  Delivery / Stakeholder Alignment
+                </h3>
+                <p class="text-zinc-500 text-sm">
+                  Cross-team communication & unblocking
+                </p>
+              </div>
+              <span class="text-xs text-zinc-500 bg-zinc-800/60 border border-zinc-700 rounded-md px-2 py-1 h-fit">
+                2021 – 2023
+              </span>
+            </div>
+
+            <ul class="mt-4 text-zinc-400 text-sm leading-relaxed space-y-2 list-disc list-inside">
+              <li>
+                Took vague business requests (“we need this file every morning
+                or we're in trouble with compliance”) and turned them into
+                signed-off user stories with owners, SLAs, and success criteria.
+              </li>
+              <li>
+                Reduced fire drills by introducing calm status updates and root
+                cause writeups instead of blame emails.
+              </li>
+              <li>
+                Earned “go to Jig, he’ll fix it” rep with leadership.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOCUS AREAS -->
+    <section id="focus" class="max-w-6xl mx-auto px-4 py-16 md:py-24 border-t border-zinc-800/60">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="md:col-span-1">
+          <h2 class="text-zinc-100 text-xl font-semibold tracking-tight">
+            What I Do
+          </h2>
+          <p class="text-zinc-500 text-sm leading-relaxed mt-4">
+            Core areas I’m interested in and currently building.
+          </p>
+        </div>
+
+        <div class="md:col-span-2 grid sm:grid-cols-2 gap-6">
+          <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
+            <div class="text-sm font-semibold text-zinc-100">
+              Integration Architecture
+            </div>
+            <div class="text-zinc-500 text-sm mt-2 leading-relaxed">
+              File movement, vendor onboarding, data contracts, compliance.
+              Clean handoffs between teams.
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
+            <div class="text-sm font-semibold text-zinc-100">
+              Reliability & Observability
+            </div>
+            <div class="text-zinc-500 text-sm mt-2 leading-relaxed">
+              Monitoring, alerts, failure playbooks, “how do we know it worked”
+              dashboards.
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
+            <div class="text-sm font-semibold text-zinc-100">
+              Communication Layer
+            </div>
+            <div class="text-zinc-500 text-sm mt-2 leading-relaxed">
+              Translating between business, dev, support, vendors. Making sure
+              everyone is aligned and calm.
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
+            <div class="text-sm font-semibold text-zinc-100">
+              Team Culture
+            </div>
+            <div class="text-zinc-500 text-sm mt-2 leading-relaxed">
+              Health · Relationships · Wealth mindset. Move fast without the
+              burnout / ego circus.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 py-16 md:py-24 border-t border-zinc-800/60">
+      <div class="max-w-xl">
+        <h2 class="text-zinc-100 text-xl font-semibold tracking-tight">
+          Contact
+        </h2>
+
+        <p class="text-zinc-500 text-sm leading-relaxed mt-4">
+          Easiest way to reach me is email. I respond.
+        </p>
+
+        <div class="mt-8 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
+          <div class="text-sm text-zinc-400 leading-relaxed">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+              <div>
+                <div class="text-zinc-100 font-medium text-base">
+                  jig@yourdomain.com
+                </div>
+                <div class="text-zinc-500 text-xs mt-1">
+                  Or DM me on LinkedIn.
+                </div>
+              </div>
+
+              <a
+                href="mailto:jig@yourdomain.com"
+                class="inline-flex items-center justify-center rounded-xl bg-indigo-600 text-white text-xs font-medium px-4 py-2 shadow-[0_20px_60px_rgba(99,102,241,0.6)] hover:bg-indigo-500 transition"
+              >
+                Email me →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-[10px] text-zinc-600 mt-10">
+          © <span id="year"></span> Jig Patel. All rights reserved.
+        </p>
+      </div>
+    </section>
+
+    <script>
+      // auto-update year in footer
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
